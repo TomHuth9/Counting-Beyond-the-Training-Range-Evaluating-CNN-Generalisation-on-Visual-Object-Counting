@@ -1,0 +1,16 @@
+experiment_name: track_c_perplexity
+dataset_root: data/dataset
+batch_size: 3264
+epochs: 60
+loss_mode: regression
+model_module: models.perplexity_cnn
+model_class: ObjectCounterCNN
+model_kwargs: {}
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 0
+results_dir: experiments/results
+track: C
+notes: "AI-generated architecture by Perplexity. GAP-based design."

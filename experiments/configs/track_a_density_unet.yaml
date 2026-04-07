@@ -1,0 +1,17 @@
+experiment_name: track_a_density_unet
+dataset_root: data/dataset
+batch_size: 16
+epochs: 60
+model_module: models.density_unet
+model_class: DensityUNet
+model_kwargs:
+  base_channels: 32
+optimizer: adam
+lr: 0.0001
+weight_decay: 0.0001
+lambda_count: 1.0
+scheduler: cosine
+num_workers: 2
+results_dir: experiments/results
+track: A
+notes: "Hand-crafted U-Net density map model. Combined density MSE + count MSE loss."

@@ -1,0 +1,18 @@
+experiment_name: track_a_classification
+dataset_root: data/dataset
+batch_size: 64
+epochs: 60
+loss_mode: classification
+model_module: models.baseline_cnn
+model_class: BaselineCNN
+model_kwargs:
+  num_classes: 30
+  loss_mode: classification
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 4
+results_dir: experiments/results
+track: A
+notes: "BaselineCNN classification head, 30 classes (counts 1-30)."

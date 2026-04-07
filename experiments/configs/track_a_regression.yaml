@@ -1,0 +1,18 @@
+experiment_name: track_a_regression
+dataset_root: data/dataset
+batch_size: 64
+epochs: 60
+loss_mode: regression
+model_module: models.baseline_cnn
+model_class: BaselineCNN
+model_kwargs:
+  num_classes: 30
+  loss_mode: regression
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 0
+results_dir: experiments/results
+track: A
+notes: "Hand-crafted global CNN, regression head, counts 1-30 dataset."

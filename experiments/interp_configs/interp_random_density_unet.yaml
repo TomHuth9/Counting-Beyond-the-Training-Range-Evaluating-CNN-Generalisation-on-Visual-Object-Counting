@@ -1,0 +1,16 @@
+experiment_name: interp_random_density_unet
+dataset_root: data/interp_random
+batch_size: 16
+epochs: 60
+model_module: models.density_unet
+model_class: DensityUNet
+model_kwargs:
+  base_channels: 32
+optimizer: adam
+lr: 0.0001
+weight_decay: 0.0001
+lambda_count: 1.0
+scheduler: cosine
+num_workers: 2
+results_dir: experiments/results
+notes: "Interpolation variation: random. Density UNet."

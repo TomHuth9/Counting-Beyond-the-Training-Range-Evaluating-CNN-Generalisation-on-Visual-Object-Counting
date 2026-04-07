@@ -1,0 +1,38 @@
+# Dataset files
+data/dataset/
+data/CLEVR_v1.0/
+data/CLEVR_v1.0.zip
+data/dataset_full/
+
+# Experiment outputs
+experiments/results/
+experiments/old_data_results/
+experiments/full_results/
+experiments/alternating_results/
+experiments/block_results/
+experiments/random_results/
+images/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.L4Projvenv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+

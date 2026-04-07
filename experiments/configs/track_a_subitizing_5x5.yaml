@@ -1,0 +1,18 @@
+experiment_name: track_a_subitizing_5x5_v2
+dataset_root: data/dataset
+batch_size: 64
+epochs: 60
+loss_mode: regression
+model_module: models.subitizing_cnn
+model_class: SubitizingCNN
+model_kwargs:
+  grid_size: 5
+  dropout: 0.3
+optimizer: adam
+lr: 0.0005
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 4
+results_dir: experiments/results
+track: A
+notes: "Improved SubitizingCNN: wider backbone (64->128->256->512) + learnable cell attention weighting."

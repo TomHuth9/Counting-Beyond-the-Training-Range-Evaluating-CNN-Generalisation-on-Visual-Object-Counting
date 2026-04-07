@@ -1,0 +1,15 @@
+experiment_name: full_perplexity
+dataset_root: data/dataset_full
+batch_size: 64
+epochs: 60
+loss_mode: regression
+model_module: models.perplexity_cnn
+model_class: ObjectCounterCNN
+model_kwargs: {}
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 4
+results_dir: experiments/results
+notes: "Full-range verification. PerplexityCNN."

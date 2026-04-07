@@ -1,0 +1,18 @@
+experiment_name: track_a_subitizing_3x3
+dataset_root: data/dataset
+batch_size: 64
+epochs: 60
+loss_mode: regression
+model_module: models.subitizing_cnn
+model_class: SubitizingCNN
+model_kwargs:
+  grid_size: 3
+  dropout: 0.3
+optimizer: adam
+lr: 0.0005
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 4
+results_dir: experiments/results
+track: A
+notes: "SubitizingCNN 3x3 grid, wider backbone (64->512), learnable attention."

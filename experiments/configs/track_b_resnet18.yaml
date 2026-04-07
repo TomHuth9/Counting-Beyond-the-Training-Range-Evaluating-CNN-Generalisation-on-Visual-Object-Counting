@@ -1,0 +1,20 @@
+experiment_name: track_b_resnet18
+dataset_root: data/dataset
+batch_size: 64
+epochs: 60
+loss_mode: regression
+model_module: models.baseline_cnn
+model_class: ResNetCounter
+model_kwargs:
+  backbone: resnet18
+  num_classes: 30
+  loss_mode: regression
+  freeze_backbone: false
+optimizer: adam
+lr: 0.0001
+weight_decay: 0.0001
+scheduler: cosine
+num_workers: 4
+results_dir: experiments/results
+track: B
+notes: "AI-suggested pretrained ResNet-18. lr=0.0001 for fine-tuning."
